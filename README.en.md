@@ -221,6 +221,20 @@ Chapter 1 frames structural instability through eight failure modes:
 | Tool calling becomes capability governance | Tool access is mistaken for scoped permission. |
 | Done becomes closure | Local completion is mistaken for lawful mission termination. |
 
+## Chapter 2 Final v7.3
+
+**Chapter 2:** The Problem Is Not Capability, But Organization Structure
+
+**Subtitle:** Why long-running AI work needs mission ownership, authority relations, evidence gates, and lawful closure
+
+**Repository publication date:** 2026-06-09
+
+Chapter 2 v7.3 is currently published as a Chinese source package. The supplied Pandoc HTML is preserved, and the full body has been converted to repository-readable Markdown with embedded figures extracted into `diagrams/`.
+
+| Edition | Source | Web Edition | Package |
+|---|---|---|---|
+| Chinese | [chapter2.md](./chapter2/final-draft-v7.3/package-v7.3/chapter2.md) / [chapter2.html](./chapter2/final-draft-v7.3/package-v7.3/chapter2.html) | [GitHub Pages Markdown](./chapter2/final-draft-v7.3/github-pages.md) | [Publishing package](./chapter2/final-draft-v7.3/package-v7.3/) |
+
 ## Reading Order
 
 Recommended path:
@@ -228,10 +242,12 @@ Recommended path:
 1. [Language gateway](./README.md)
 2. [Chapter 1 Version Map](./chapter1/)
 3. [Chapter 1 Final v3](./chapter1/final-draft-v3/)
-4. [Chapter 1 Reference Evidence](./chapter1/references/)
-5. [Series Outline](./.internal/unpublished/series/outline.md)
-6. [Whitepaper Outline](./.internal/unpublished/whitepaper/outline.md)
-7. [Wiki Home](./.internal/unpublished/wiki/Home.md)
+4. [Chapter 2 Version Map](./chapter2/)
+5. [Chapter 2 Final v7.3](./chapter2/final-draft-v7.3/)
+6. [Chapter 1 Reference Evidence](./chapter1/references/)
+7. [Series Outline](./.internal/unpublished/series/outline.md)
+8. [Whitepaper Outline](./.internal/unpublished/whitepaper/outline.md)
+9. [Wiki Home](./.internal/unpublished/wiki/Home.md)
 
 ## Public GitHub Configuration
 
@@ -274,6 +290,11 @@ make -f .internal/engineering/Makefile check
 │   ├── references/
 │   ├── en/
 │   └── zh/
+├── chapter2/
+│   ├── README.md
+│   ├── README.zh-CN.md
+│   └── final-draft-v7.3/
+│       └── package-v7.3/
 └── .internal/
     ├── engineering/
     ├── repository/
@@ -348,4 +369,4 @@ A public architecture, article, and whitepaper repository for a governed persist
 
 ## License / Reuse
 
-Reuse terms are recorded in [.internal/repository/legal/LICENSE.md](./.internal/repository/legal/LICENSE.md). Until broader reuse rights are explicitly granted, treat this repository as public documentation and whitepaper draft material. When citing the project, cite Chapter 1's canonical PDFs or GitHub Pages editions.
+Reuse terms are recorded in [.internal/repository/legal/LICENSE.md](./.internal/repository/legal/LICENSE.md). Until broader reuse rights are explicitly granted, treat this repository as public documentation and whitepaper draft material. When citing the project, cite the canonical Chapter 1 PDFs, the Chapter 1 GitHub Pages editions, or the Chapter 2 v7.3 package artifacts.

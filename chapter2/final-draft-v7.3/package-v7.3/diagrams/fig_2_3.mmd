@@ -1,0 +1,10 @@
+flowchart LR
+ A[Raw Request / Sidecar<br/>原始请求 + 入口元数据<br/>保留未解释版本] --> B[Draft Mission Envelope<br/>任务封套草案<br/>owner · scope · constraints]
+ B --> C[CR Truth Check<br/>当前真值检查<br/>canonical / projection split]
+ C --> D[CK Authority<br/>权限裁决<br/>ALLOW · DENY · HOLD · ESCALATE]
+ D --> E[Route Mode Decision<br/>路由模式裁决<br/>single · bounded · council?]
+ E --> F[Routing / Binding<br/>条件路由 + 参与者绑定<br/>routing? · council? · binding?]
+ F --> G[Execution / Evidence<br/>执行片段 + 证据准入<br/>capability call → receipt]
+ G --> H[Audit / State Transition<br/>审计? + 状态转移<br/>delta · non-promotion · no mutation]
+ H --> I[Closure / Stop / Handoff<br/>结案 / 诚实停止 / 部分移交]
+ G -. 证据不足或 audit 未解除 → 返回执行片段 .-> E

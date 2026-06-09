@@ -71,6 +71,23 @@ required_artifacts=(
   chapter1/final-draft-v3/package-v3-en/chapter1.pdf
   chapter1/final-draft-v3/github-pages.md
   chapter1/final-draft-v3/en/github-pages.md
+  chapter2/README.md
+  chapter2/README.zh-CN.md
+  chapter2/final-draft-v7.3/index.md
+  chapter2/final-draft-v7.3/github-pages.md
+  chapter2/final-draft-v7.3/package-v7.3/README.md
+  chapter2/final-draft-v7.3/package-v7.3/chapter2.md
+  chapter2/final-draft-v7.3/package-v7.3/chapter2.html
+  chapter2/final-draft-v7.3/package-v7.3/diagrams/fig_2_1.png
+  chapter2/final-draft-v7.3/package-v7.3/diagrams/fig_2_1.mmd
+  chapter2/final-draft-v7.3/package-v7.3/diagrams/fig_2_2.png
+  chapter2/final-draft-v7.3/package-v7.3/diagrams/fig_2_2.mmd
+  chapter2/final-draft-v7.3/package-v7.3/diagrams/fig_2_3.png
+  chapter2/final-draft-v7.3/package-v7.3/diagrams/fig_2_3.mmd
+  chapter2/final-draft-v7.3/package-v7.3/diagrams/fig_2_4.png
+  chapter2/final-draft-v7.3/package-v7.3/diagrams/fig_2_4.mmd
+  chapter2/final-draft-v7.3/package-v7.3/diagrams/fig_2_5.png
+  chapter2/final-draft-v7.3/package-v7.3/diagrams/fig_2_5.mmd
   .internal/unpublished/publishing/chapter-01/substack/chapter1.substack.md
   .internal/unpublished/publishing/chapter-01/en/substack/chapter1.substack.md
   .internal/unpublished/publishing/chapter-01/hugging-face/README.md
@@ -89,7 +106,7 @@ unexpected_root_entries=()
 while IFS= read -r entry; do
   name="${entry#./}"
   case "$name" in
-    .git|.gitignore|.internal|README.md|README.en.md|README.zh-CN.md|.github|chapter1)
+    .git|.gitignore|.internal|README.md|README.en.md|README.zh-CN.md|.github|chapter1|chapter2)
       ;;
     *)
       unexpected_root_entries+=("$name")
@@ -99,7 +116,7 @@ done < <(find . -mindepth 1 -maxdepth 1 -print)
 
 if ((${#unexpected_root_entries[@]} > 0)); then
   printf '%s\n' "${unexpected_root_entries[@]}"
-  fail "Unexpected root-level entries found. Keep root visible topology to README language entries, .github/, chapter1/, and hidden internals."
+  fail "Unexpected root-level entries found. Keep root visible topology to README language entries, .github/, chapter1/, chapter2/, and hidden internals."
 fi
 
 forbidden_tracked=()

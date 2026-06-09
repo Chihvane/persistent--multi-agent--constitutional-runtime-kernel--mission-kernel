@@ -31,6 +31,9 @@ It argues that long-running AI work cannot become reliable only by giving one ag
 - [Chapter 1 version map](./chapter1/)
 - [Chapter 1 Chinese final PDF](./chapter1/final-draft-v3/package-v3/chapter1.pdf)
 - [Chapter 1 English final PDF](./chapter1/final-draft-v3/package-v3-en/chapter1.pdf)
+- [Chapter 2 version map](./chapter2/)
+- [Chapter 2 v7.3 GitHub Pages edition](./chapter2/final-draft-v7.3/github-pages.md)
+- [Chapter 2 v7.3 Markdown source](./chapter2/final-draft-v7.3/package-v7.3/chapter2.md)
 - [Citation evidence index](./chapter1/references/citation-evidence-index.md)
 - [Wiki source](./.internal/unpublished/wiki/Home.md)
 - [Public release setup](./.internal/repository/policy/PUBLIC_RELEASE.md)
@@ -51,6 +54,8 @@ Authoring and policy copies remain under `.internal/` so release checks can keep
 ## Canonical Rule
 
 For Chapter 1, each language edition's PDF is the final authority for both text and layout. If Markdown, GitHub Pages, Substack, Hugging Face, or Wiki editions diverge from the matching PDF, correct the platform edition against the PDF.
+
+For Chapter 2 v7.3, the supplied source is preserved as `chapter2.html`, with a repository-readable `chapter2.md` conversion and extracted figure assets. If a canonical PDF / DOCX package is generated later, update the Chapter 2 version map to name that artifact as the layout authority.
 
 ## Repository Boundary
 

@@ -622,6 +622,20 @@ Chapter 1 将结构性失稳归纳为八类 failure modes：
 | Tool calling becomes capability governance | 拥有工具被误认为拥有 scoped permission。 |
 | Done becomes closure | 局部完成被误认为 lawful mission termination。 |
 
+## Chapter 2 Final v7.3
+
+**Chapter 2:** 问题不是能力，而是组织结构 / The Problem Is Not Capability, But Organization Structure
+
+**Subtitle:** 为什么长期 AI 工作需要任务归属、权限关系、证据门与合法结案
+
+**Repository publication date:** 2026-06-09
+
+Chapter 2 v7.3 目前发布为中文源稿包。你提供的 Pandoc HTML 已保留为原始源文件，完整正文已转换为仓库可读 Markdown，并将 5 张内嵌图抽出到 `diagrams/`。
+
+| Edition | Source | Web Edition | Package |
+|---|---|---|---|
+| Chinese | [chapter2.md](./chapter2/final-draft-v7.3/package-v7.3/chapter2.md) / [chapter2.html](./chapter2/final-draft-v7.3/package-v7.3/chapter2.html) | [GitHub Pages Markdown](./chapter2/final-draft-v7.3/github-pages.md) | [Publishing package](./chapter2/final-draft-v7.3/package-v7.3/) |
+
 ## 阅读顺序
 
 推荐阅读顺序：
@@ -629,10 +643,12 @@ Chapter 1 将结构性失稳归纳为八类 failure modes：
 1. [Series Outline](./.internal/unpublished/series/outline.md)
 2. [Chapter 1 Version Map](./chapter1/)
 3. [Chapter 1 Final v3](./chapter1/final-draft-v3/)
-4. [Chapter 1 Reference Evidence](./chapter1/references/)
-5. [Whitepaper Outline](./.internal/unpublished/whitepaper/outline.md)
-6. [Glossary](./.internal/repository/concepts/glossary.md)
-7. [Wiki Home](./.internal/unpublished/wiki/Home.md)
+4. [Chapter 2 Version Map](./chapter2/)
+5. [Chapter 2 Final v7.3](./chapter2/final-draft-v7.3/)
+6. [Chapter 1 Reference Evidence](./chapter1/references/)
+7. [Whitepaper Outline](./.internal/unpublished/whitepaper/outline.md)
+8. [Glossary](./.internal/repository/concepts/glossary.md)
+9. [Wiki Home](./.internal/unpublished/wiki/Home.md)
 
 ## 发布输出
 
@@ -642,6 +658,7 @@ Chapter 1 将结构性失稳归纳为八类 failure modes：
 
 - [Chinese GitHub Pages edition](./chapter1/final-draft-v3/github-pages.md)
 - [English GitHub Pages edition](./chapter1/final-draft-v3/en/github-pages.md)
+- [Chapter 2 v7.3 GitHub Pages edition](./chapter2/final-draft-v7.3/github-pages.md)
 - Shared styling: [.internal/engineering/assets/main.scss](./.internal/engineering/assets/main.scss)
 
 ### GitHub Wiki
@@ -705,6 +722,11 @@ raw reference PDF corpus 默认不提交到仓库。这样可以保持公开仓�
 │   ├── references/
 │   ├── en/
 │   └── zh/
+├── chapter2/
+│   ├── README.md
+│   ├── README.zh-CN.md
+│   └── final-draft-v7.3/
+│       └── package-v7.3/
 └── .internal/
     ├── engineering/
     │   ├── Makefile
@@ -857,8 +879,9 @@ make -f .internal/engineering/Makefile check
 - Hugging Face README editions: generated
 - GitHub Wiki source: drafted
 - Chapter 1 reference evidence index: complete
+- Chapter 2 v7.3 Chinese package: complete
 - Full whitepaper: outline stage
-- Chapters 2-8: planned
+- Chapters 3-8: planned
 
 ## 项目成熟度声明
 
@@ -907,13 +930,11 @@ tool capability without governance
 continuation without lawful closure
 ```
 
-### Chapters 2-7 Draft Roadmap
-
-以下章节不是 final authority。标题与内部结构会随白皮书稳定而调整。
-
 #### Chapter 2: The Problem Is Not Capability, but Organization
 
-Chapter 2 将项目从“更强 agent”重新定位到“受治理的任务组织”。
+**Current release:** [Chapter 2 Final v7.3](./chapter2/final-draft-v7.3/)
+
+Chapter 2 将项目从“更强 agent”重新定位到“受治理的任务组织”。它把 capability / ownership、role / authority、collaboration / organization、memory / evidence、done / closure 拆成可检查的 runtime object 边界。
 
 核心 claims：
 
@@ -931,6 +952,10 @@ Done != Closure
 - 分离 execution substrate 与 governance substrate
 - 引入 CR / CK / MK 作为 nested adjudicating layers
 - 定义为什么 mission ownership、authority relations、evidence gates、state deltas 与 closure receipts 必须存在于 capability systems 之上
+
+### Chapters 3-7 Draft Roadmap
+
+以下章节不是 final authority。标题与内部结构会随白皮书稳定而调整。
 
 #### Chapter 3: Governed Persistent Multi-Agent Task System
 
@@ -1134,4 +1159,4 @@ Mission is the unit of governance.
 
 ## License / Reuse
 
-复用条款见 [.internal/repository/legal/LICENSE.md](./.internal/repository/legal/LICENSE.md)。在更宽泛的复用权利被明确授予之前，请将本仓库视为公开 documentation 与 whitepaper draft。引用本项目时，请引用 Chapter 1 的 canonical PDFs 或 GitHub Pages editions。
+复用条款见 [.internal/repository/legal/LICENSE.md](./.internal/repository/legal/LICENSE.md)。在更宽泛的复用权利被明确授予之前，请将本仓库视为公开 documentation 与 whitepaper draft。引用本项目时，请引用 Chapter 1 的 canonical PDFs / GitHub Pages editions，或 Chapter 2 v7.3 的 package artifacts。

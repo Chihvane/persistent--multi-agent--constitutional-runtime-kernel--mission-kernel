@@ -1,0 +1,8 @@
+flowchart LR
+ CAN[CAN / 执行能力<br/>搜索 · 写文件 · 调用工具 · 维护 session<br/>回答：这个节点能做什么动作？]
+ MAY[MAY / 授权与归属<br/>为哪个 mission 做？谁授权？<br/>会改变什么 state surface？能否 closure？]
+ COST[混淆的代价<br/>能调工具被误读成有权改任务<br/>endpoint 在线被误读成主权中心]
+ RULE[正确的运行规则<br/>每次能力调用绑定 mission_id<br/>authority_relation · evidence · receipt]
+ CAN -->|需要治理层裁决| MAY
+ CAN -.-> COST
+ MAY -.-> RULE

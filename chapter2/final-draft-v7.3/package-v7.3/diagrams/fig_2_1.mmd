@@ -1,0 +1,13 @@
+flowchart TB
+ A[Root Owner / Request<br/>根所有者 / 请求<br/>chat · CLI · API · issue] --> B[Constitutional Runtime<br/>CR current truth · CK authority · MK mission lifecycle]
+ L[Authority Gate<br/>owner · support · recon<br/>routing · audit · escalation · closure authority] --> B
+ R[Evidence Gate<br/>memory → evidence<br/>state_delta → receipt<br/>non-promotion → receipt] --> B
+ B --> C[Execution Adapter Layer<br/>gateway · provider router · workflow engine · tools · sub-agent sessions<br/>replaceable; mission sovereignty remains above]
+ C --> D1[Runtime A<br/>agent runtime]
+ C --> D2[Runtime B<br/>gateway / channels]
+ C --> D3[Runtime C<br/>tool registry / MCP]
+ C --> D4[Runtime D<br/>sub-agent session]
+ D1 -. outputs / artifacts / traces / receipts .-> C
+ D2 -. outputs / artifacts / traces / receipts .-> C
+ D3 -. outputs / artifacts / traces / receipts .-> C
+ D4 -. outputs / artifacts / traces / receipts .-> C

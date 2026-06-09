@@ -1,0 +1,11 @@
+flowchart TB
+ U[User-facing Surface<br/>Chat · CLI · Issue · Web UI] --> M[Mission Object<br/>mission_id · owner · authority<br/>evidence · state_transition · closure]
+ M --> P[Runtime Participants<br/>typed participants<br/>not law sources]
+ M --> R{route_mode_decision}
+ R --> A[single actor<br/>低风险 / 明确 owner]
+ R --> B[bounded mandate<br/>预定义 scope / mandate]
+ R --> C[recon / hold<br/>目标不清或证据不足]
+ R --> D[embedded audit<br/>高风险或需复核]
+ R --> E[temporary council<br/>跨域 / 会审 / 特殊审计]
+ RC[Receipt Chain<br/>intake → CR truth → authority → route_mode → routing? → council?<br/>participant_binding? → execution → evidence → audit? → state_transition → closure]
+ R --> RC
