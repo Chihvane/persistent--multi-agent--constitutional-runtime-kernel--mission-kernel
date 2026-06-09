@@ -1,9 +1,21 @@
 # constitutional_runtime
 
+**Constitutional Runtime 是一种用于持久化多智能体任务执行的受治理运行时架构。它将 capability 与 ownership、role 与 authority、memory 与 evidence、local completion 与 lawful closure 分开。**
+
+长期运行的 AI 工作，不能只靠给单个 agent 更多记忆、更多工具或更大的上下文窗口来变得可靠。它需要一个受治理的运行时，使 **mission ownership、authority relations、evidence gates、state transitions、audit receipts 与 lawful closure** 成为显式的运行时对象。
+
+## 现在阅读
+
+- [Chapter 1 Final v3](./chapter1/final-draft-v3/)：Agent OS 的结构性失稳，包含中英文 canonical PDF。
+- [Chapter 2 Final v7.3](./chapter2/final-draft-v7.3/)：为什么根本问题是组织结构，而不是能力。
+- [引用证据](./chapter1/references/) 与 [复用许可](./LICENSE)：用于引用、翻译、改编与 citation。
+
 [English](./README.en.md) | [简体中文](./README.zh-CN.md)
 
 [![Public Readiness](https://github.com/Chihvane/persistent--multi-agent--constitutional-runtime-kernel--mission-kernel/actions/workflows/public-check.yml/badge.svg)](https://github.com/Chihvane/persistent--multi-agent--constitutional-runtime-kernel--mission-kernel/actions/workflows/public-check.yml)
 [![Deploy GitHub Pages](https://github.com/Chihvane/persistent--multi-agent--constitutional-runtime-kernel--mission-kernel/actions/workflows/pages.yml/badge.svg)](https://github.com/Chihvane/persistent--multi-agent--constitutional-runtime-kernel--mission-kernel/actions/workflows/pages.yml)
+
+## 仓库角色
 
 > 一个面向持久化多智能体运行时的公开世界观、概念系统、系列文章与技术白皮书仓库。
 
@@ -18,14 +30,6 @@
 仓库名：
 
 `persistent--multi-agent--constitutional-runtime-kernel--mission-kernel`
-
-## 一句话论点
-
-长期运行的 AI 工作，不能只靠给单个 agent 更多记忆、更多工具或更大的上下文窗口来变得可靠。它需要一个受治理的运行时，使 **mission ownership、authority relations、evidence gates、state transitions、audit receipts 与 lawful closure** 成为显式的运行时对象。
-
-## 一句话定义
-
-**Constitutional Runtime 是一种用于持久化多智能体任务执行的受治理运行时架构。它将 capability 与 ownership、role 与 authority、memory 与 evidence、local completion 与 lawful closure 分开。**
 
 它的目的不是制造“更多 agent”，而是让长期 AI 工作持续保存：
 
@@ -600,8 +604,8 @@ Chapter 1 final release 有两个 canonical language editions。每个语言版�
 
 | Edition | Canonical PDF | Web Edition | Platform Package |
 |---|---|---|---|
-| Chinese | [chapter1.pdf](./chapter1/final-draft-v3/package-v3/chapter1.pdf) | [GitHub Pages Markdown](./chapter1/final-draft-v3/github-pages.md) | [Publishing package](./.internal/unpublished/publishing/chapter-01/) |
-| English | [chapter1.pdf](./chapter1/final-draft-v3/package-v3-en/chapter1.pdf) | [GitHub Pages Markdown](./chapter1/final-draft-v3/en/github-pages.md) | [Publishing package](./.internal/unpublished/publishing/chapter-01/en/) |
+| Chinese | [chapter1.pdf](./chapter1/final-draft-v3/package-v3/chapter1.pdf) | [GitHub Pages Markdown](./chapter1/final-draft-v3/github-pages.md) | [Publishing package](./chapter1/final-draft-v3/package-v3/) |
+| English | [chapter1.pdf](./chapter1/final-draft-v3/package-v3-en/chapter1.pdf) | [GitHub Pages Markdown](./chapter1/final-draft-v3/en/github-pages.md) | [Publishing package](./chapter1/final-draft-v3/package-v3-en/) |
 
 Source packages:
 
@@ -640,15 +644,14 @@ Chapter 2 v7.3 目前发布为中文源稿包。你提供的 Pandoc HTML 已保�
 
 推荐阅读顺序：
 
-1. [Series Outline](./.internal/unpublished/series/outline.md)
-2. [Chapter 1 Version Map](./chapter1/)
-3. [Chapter 1 Final v3](./chapter1/final-draft-v3/)
-4. [Chapter 2 Version Map](./chapter2/)
-5. [Chapter 2 Final v7.3](./chapter2/final-draft-v7.3/)
-6. [Chapter 1 Reference Evidence](./chapter1/references/)
-7. [Whitepaper Outline](./.internal/unpublished/whitepaper/outline.md)
-8. [Glossary](./.internal/repository/concepts/glossary.md)
-9. [Wiki Home](./.internal/unpublished/wiki/Home.md)
+1. [Chapter 1 Version Map](./chapter1/)
+2. [Chapter 1 Final v3](./chapter1/final-draft-v3/)
+3. [Chapter 2 Version Map](./chapter2/)
+4. [Chapter 2 Final v7.3](./chapter2/final-draft-v7.3/)
+5. [Chapter 1 Reference Evidence](./chapter1/references/)
+6. [Repository Map](./docs/repository-map.md)
+7. [Public Publishing Notes](./docs/publishing.md)
+8. [Owner Action Checklist](./docs/owner-actions.md)
 
 ## 发布输出
 
@@ -659,34 +662,19 @@ Chapter 2 v7.3 目前发布为中文源稿包。你提供的 Pandoc HTML 已保�
 - [Chinese GitHub Pages edition](./chapter1/final-draft-v3/github-pages.md)
 - [English GitHub Pages edition](./chapter1/final-draft-v3/en/github-pages.md)
 - [Chapter 2 v7.3 GitHub Pages edition](./chapter2/final-draft-v7.3/github-pages.md)
-- Shared styling: [.internal/engineering/assets/main.scss](./.internal/engineering/assets/main.scss)
+- Shared styling is maintained by the repository's Pages workflow.
 
 ### GitHub Wiki
 
-GitHub Wiki 源稿保存在 [.internal/unpublished/wiki/](./.internal/unpublished/wiki/)，便于发布前 review。
-
-Start pages:
-
-- [Wiki Home](./.internal/unpublished/wiki/Home.md)
-- [Wiki Sidebar](./.internal/unpublished/wiki/_Sidebar.md)
-- [Public Release Checklist](./.internal/unpublished/wiki/Public-Release-Checklist.md)
-- [Wiki Sync Guide](./.internal/unpublished/publishing/wiki-sync.md)
-
-GitHub 会把 wiki 页面存放在单独的 `*.wiki.git` 仓库中。只有在 `make -f .internal/engineering/Makefile check` 通过后，才应从 `.internal/unpublished/wiki/` 发布。
+GitHub Wiki 源稿属于发布前 authoring material，不从公开 README 直接链接。公开读者应从本 README、[Repository Map](./docs/repository-map.md) 与 chapter version maps 进入。
 
 ### Substack
 
-- [Chinese Substack paste edition](./.internal/unpublished/publishing/chapter-01/substack/chapter1.substack.md)
-- [English Substack paste edition](./.internal/unpublished/publishing/chapter-01/en/substack/chapter1.substack.md)
-
-Substack 不保留 custom CSS 或 pandoc div blocks，所以 Substack 版本将 definition/example boxes 展平为普通 Markdown，并使用明确的 figure-upload markers。
+Substack paste editions are prepared as internal publishing artifacts before publication. The public source of record remains the chapter package and canonical PDF for the matching language edition.
 
 ### Hugging Face
 
-- [Chinese Hugging Face README edition](./.internal/unpublished/publishing/chapter-01/hugging-face/README.md)
-- [English Hugging Face README edition](./.internal/unpublished/publishing/chapter-01/en/hugging-face/README.md)
-
-每个 Hugging Face package 都包含对应的 final PDF 与 figure assets。
+Hugging Face README editions are prepared as platform packages. Each public package should point back to the chapter version map and canonical chapter artifact.
 
 ## 引用证据
 
@@ -761,20 +749,21 @@ raw reference PDF corpus 默认不提交到仓库。这样可以保持公开仓�
 从这里开始：
 
 ```text
-.internal/unpublished/series/outline.md
 chapter1/final-draft-v3/
-.internal/unpublished/whitepaper/outline.md
-.internal/repository/concepts/glossary.md
-.internal/unpublished/wiki/Home.md
+chapter2/final-draft-v7.3/
+chapter1/references/
+docs/repository-map.md
+docs/publishing.md
 ```
 
 ### 发布
 
-使用生成好的平台发布包：
+使用公开发布包：
 
 ```text
-.internal/unpublished/publishing/chapter-01/
-.internal/unpublished/publishing/chapter-01/en/
+chapter1/final-draft-v3/package-v3/
+chapter1/final-draft-v3/package-v3-en/
+chapter2/final-draft-v7.3/package-v7.3/
 ```
 
 ### 验证引用
@@ -819,16 +808,13 @@ GitHub Actions 的公开入口保存在 `.github/workflows/`。`.internal/engine
 
 ## 公开发布设置
 
-公开发布配置记录在 [.internal/repository/policy/PUBLIC_RELEASE.md](./.internal/repository/policy/PUBLIC_RELEASE.md)。
+公开发布操作请参考 [Owner Action Checklist](./docs/owner-actions.md)。
 
 Required local/public files include:
 
-- [Environment metadata template](./.internal/engineering/site/.env.example)
-- [License](./.internal/repository/legal/LICENSE.md)
-- [Contribution guide](./.internal/repository/policy/CONTRIBUTING.md)
-- [Security policy](./.internal/repository/policy/SECURITY.md)
-- [Support policy](./.internal/repository/policy/SUPPORT.md)
-- [Citation metadata](./.internal/repository/legal/CITATION.cff)
+- [Content license](./LICENSE)
+- [Code license](./LICENSE-CODE)
+- [Citation metadata](./CITATION.cff)
 - [Active public readiness workflow](./.github/workflows/public-check.yml)
 - [Active GitHub Pages workflow](./.github/workflows/pages.yml)
 - [Bilingual issue template](./.github/ISSUE_TEMPLATE/docs_issue.yml)
@@ -1159,4 +1145,15 @@ Mission is the unit of governance.
 
 ## License / Reuse
 
-复用条款见 [.internal/repository/legal/LICENSE.md](./.internal/repository/legal/LICENSE.md)。在更宽泛的复用权利被明确授予之前，请将本仓库视为公开 documentation 与 whitepaper draft。引用本项目时，请引用 Chapter 1 的 canonical PDFs / GitHub Pages editions，或 Chapter 2 v7.3 的 package artifacts。
+本仓库采用双轨许可：
+
+- **文字与图示内容** —— 所有文章、白皮书章节、图表、术语表与发布包 —— 采用 **[知识共享 署名 4.0 国际 (CC BY 4.0)](./LICENSE)** 许可。在适当署名的前提下，你可以自由分享、引用、翻译并改编，包括商业用途。
+- **代码** —— 脚本、构建自动化与 CI 配置 —— 采用 **[MIT 许可](./LICENSE-CODE)**。
+
+引用本项目时，请使用仓库页的 "Cite this repository" 按钮（由 [`CITATION.cff`](./CITATION.cff) 提供），或：
+
+> Chihvane, "constitutional_runtime", 2026,
+> https://github.com/Chihvane/persistent--multi-agent--constitutional-runtime-kernel--mission-kernel
+> 采用 CC BY 4.0 许可。
+
+按章引用时，请引用各章 canonical PDF、Chapter 2 v7.3 package artifacts，或可用的 GitHub Release 标签。

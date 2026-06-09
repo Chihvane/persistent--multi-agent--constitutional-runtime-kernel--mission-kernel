@@ -1,0 +1,43 @@
+cff-version: 1.2.0
+message: "If you reference or build on this work, please cite it as below."
+title: "constitutional_runtime: A Governed Runtime Architecture for Persistent Multi-Agent Task Execution"
+abstract: >-
+  Public worldview, concept vocabulary, essay series, and technical whitepaper
+  for a governed persistent multi-agent runtime. It argues that reliable
+  long-running AI work requires a governed runtime in which mission ownership,
+  authority relations, evidence gates, state transitions, audit receipts, and
+  lawful closure are explicit runtime objects, organized around three
+  adjudicating spines: Constitutional Runtime (CR), Constitutional Kernel (CK),
+  and Mission Kernel (MK).
+type: software
+authors:
+  - family-names: "Chihvane"
+    # TODO(owner): add given-names if you want full-name citation, and ORCID if available.
+    # orcid: "https://orcid.org/0000-0000-0000-0000"
+repository-code: "https://github.com/Chihvane/persistent--multi-agent--constitutional-runtime-kernel--mission-kernel"
+url: "https://chihvane.github.io/persistent--multi-agent--constitutional-runtime-kernel--mission-kernel/"
+license: CC-BY-4.0
+version: "chapter2-v7.3"
+date-released: "2026-06-09"
+keywords:
+  - multi-agent systems
+  - ai governance
+  - ai safety
+  - agent architecture
+  - large language models
+  - runtime architecture
+  - mission kernel
+  - constitutional runtime
+references:
+  - type: article
+    title: "Chapter 1: Structural Instability in Agent OS"
+    authors:
+      - family-names: "Chihvane"
+    date-released: "2026-05-14"
+    notes: "Final v3. Canonical PDFs (zh/en) in chapter1/final-draft-v3/."
+  - type: article
+    title: "Chapter 2: The Problem Is Not Capability, But Organization Structure"
+    authors:
+      - family-names: "Chihvane"
+    date-released: "2026-06-09"
+    notes: "Final v7.3. Source package in chapter2/final-draft-v7.3/."

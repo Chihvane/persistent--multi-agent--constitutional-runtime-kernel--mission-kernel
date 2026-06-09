@@ -46,12 +46,8 @@ These PDFs are the canonical sources for final formatting and final text.
 
 - [Chinese GitHub Pages edition](./github-pages.md): styled web edition with definition/example boxes preserved
 - [English GitHub Pages edition](./en/github-pages.md): styled web edition with definition/example boxes preserved
-- [Chinese Substack package](../../.internal/unpublished/publishing/chapter-01/substack/): flattened paste edition plus figure assets
-- [English Substack package](../../.internal/unpublished/publishing/chapter-01/en/substack/): flattened paste edition plus figure assets
-- [Chinese Hugging Face package](../../.internal/unpublished/publishing/chapter-01/hugging-face/): README edition plus figure assets and canonical PDF
-- [English Hugging Face package](../../.internal/unpublished/publishing/chapter-01/en/hugging-face/): README edition plus figure assets and canonical PDF
-- [Chinese conversion manifest](../../.internal/unpublished/publishing/chapter-01/conversion-manifest.md): source hashes and conversion rules
-- [English conversion manifest](../../.internal/unpublished/publishing/chapter-01/en/conversion-manifest.md): source hashes and conversion rules
+- Substack and Hugging Face editions are prepared as platform-specific publication artifacts before release. Public readers should use the canonical PDFs and GitHub Pages editions listed above.
+- Conversion manifests are maintained as release engineering artifacts and are not part of the public navigation surface.
 
 ## Publication Rule
 
