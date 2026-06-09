@@ -1,5 +1,7 @@
 # License
 
+NOTE: The repository root LICENSE (CC BY 4.0) and LICENSE-CODE (MIT) are the canonical public license terms. This internal note is non-authoritative.
+
 Copyright (c) 2026 constitutional_runtime authors.
 
 This repository is publicly readable as the mission, article, whitepaper, and

@@ -1,13 +1,14 @@
 # constitutional_runtime
 
-[English](./README.en.md) | [简体中文](./README.zh-CN.md)
+**Constitutional Runtime is a governed runtime architecture for persistent multi-agent task execution. It separates capability from ownership, role from authority, memory from evidence, and local completion from lawful closure.**
 
-[![Public Readiness](https://github.com/Chihvane/persistent--multi-agent--constitutional-runtime-kernel--mission-kernel/actions/workflows/public-check.yml/badge.svg)](https://github.com/Chihvane/persistent--multi-agent--constitutional-runtime-kernel--mission-kernel/actions/workflows/public-check.yml)
-[![Deploy GitHub Pages](https://github.com/Chihvane/persistent--multi-agent--constitutional-runtime-kernel--mission-kernel/actions/workflows/pages.yml/badge.svg)](https://github.com/Chihvane/persistent--multi-agent--constitutional-runtime-kernel--mission-kernel/actions/workflows/pages.yml)
+Long-running AI work cannot become reliable only by giving one agent more memory, more tools, or a larger context window. It needs a governed runtime where mission ownership, authority relations, evidence gates, audit receipts, state transitions, and lawful closure are explicit runtime objects.
 
-> Public mission, essays, diagrams, evidence indexes, and whitepaper drafts for a governed persistent multi-agent runtime.
->
-> 面向受治理的持久化多智能体运行时的公开世界观、文章、图表、证据索引与白皮书草稿仓库。
+## Read Now
+
+- [Chapter 1 version map](./chapter1/): structural instability in Agent OS, with Chinese and English canonical PDFs.
+- [Chapter 2 version map](./chapter2/): why the root problem is organization structure, not capability.
+- [Citation evidence index](./chapter1/references/citation-evidence-index.md) and [reuse terms](./LICENSE) for quoting, translating, and citing the project.
 
 ## Choose A Language
 
@@ -16,27 +17,24 @@
 | English | [README.en.md](./README.en.md) |
 | 简体中文 | [README.zh-CN.md](./README.zh-CN.md) |
 
+[![Public Readiness](https://github.com/Chihvane/persistent--multi-agent--constitutional-runtime-kernel--mission-kernel/actions/workflows/public-check.yml/badge.svg)](https://github.com/Chihvane/persistent--multi-agent--constitutional-runtime-kernel--mission-kernel/actions/workflows/public-check.yml)
+[![Deploy GitHub Pages](https://github.com/Chihvane/persistent--multi-agent--constitutional-runtime-kernel--mission-kernel/actions/workflows/pages.yml/badge.svg)](https://github.com/Chihvane/persistent--multi-agent--constitutional-runtime-kernel--mission-kernel/actions/workflows/pages.yml)
+
+> Public mission, essays, diagrams, evidence indexes, and whitepaper drafts for a governed persistent multi-agent runtime.
+>
+> 面向受治理的持久化多智能体运行时的公开世界观、文章、图表、证据索引与白皮书草稿仓库。
+
 ## What This Repository Is
 
 This is the public documentation and publication home for `constitutional_runtime`.
 
-It argues that long-running AI work cannot become reliable only by giving one agent more memory, more tools, or a larger context window. It needs a governed runtime where mission ownership, authority relations, evidence gates, audit receipts, state transitions, and lawful closure are explicit runtime objects.
-
 本仓库不是实现源码仓库。它公开的是概念、文章、白皮书路线、图表、引用证据与发布包；私有源码、私有 prompt、内部日志、凭证和运行痕迹不在这里公开。
 
-## Start Reading
+## Public Orientation
 
-- [English overview](./README.en.md)
-- [中文总览](./README.zh-CN.md)
-- [Chapter 1 version map](./chapter1/)
-- [Chapter 1 Chinese final PDF](./chapter1/final-draft-v3/package-v3/chapter1.pdf)
-- [Chapter 1 English final PDF](./chapter1/final-draft-v3/package-v3-en/chapter1.pdf)
-- [Chapter 2 version map](./chapter2/)
-- [Chapter 2 v7.3 GitHub Pages edition](./chapter2/final-draft-v7.3/github-pages.md)
-- [Chapter 2 v7.3 Markdown source](./chapter2/final-draft-v7.3/package-v7.3/chapter2.md)
-- [Citation evidence index](./chapter1/references/citation-evidence-index.md)
-- [Wiki source](./.internal/unpublished/wiki/Home.md)
-- [Public release setup](./.internal/repository/policy/PUBLIC_RELEASE.md)
+- [Repository map](./docs/repository-map.md)
+- [Public publishing notes](./docs/publishing.md)
+- [Owner action checklist](./docs/owner-actions.md)
 
 ## Public GitHub Configuration
 
@@ -79,3 +77,16 @@ Run the public readiness check before publishing:
 ```bash
 make -f .internal/engineering/Makefile check
 ```
+
+## License / Reuse
+
+This repository uses a dual-track license:
+
+- **Written and visual content** is licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](./LICENSE).
+- **Code, scripts, build automation, and CI configuration** are licensed under the [MIT License](./LICENSE-CODE).
+
+When citing this project, use [CITATION.cff](./CITATION.cff) or cite:
+
+> Chihvane, "constitutional_runtime", 2026,
+> https://github.com/Chihvane/persistent--multi-agent--constitutional-runtime-kernel--mission-kernel
+> Licensed under CC BY 4.0.

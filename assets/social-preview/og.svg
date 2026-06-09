@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640" role="img" aria-labelledby="title desc">
+  <title id="title">constitutional_runtime social preview</title>
+  <desc id="desc">From Single-Agent OS to Constitutional Runtime: a governed runtime for persistent multi-agent AI.</desc>
+  <rect width="1280" height="640" fill="#1e2327"/>
+  <rect x="48" y="48" width="1184" height="544" rx="18" fill="none" stroke="#3a444c" stroke-width="2"/>
+  <text x="76" y="96" font-family="Menlo, Consolas, monospace" font-size="24" fill="#9ca8b3">constitutional_runtime</text>
+  <text x="76" y="198" font-family="Inter, Arial, Helvetica, sans-serif" font-size="62" font-weight="800" fill="#e8e8e8">From Single-Agent OS</text>
+  <text x="76" y="270" font-family="Inter, Arial, Helvetica, sans-serif" font-size="62" font-weight="800" fill="#e8e8e8">to Constitutional Runtime</text>
+  <text x="76" y="336" font-family="Inter, Arial, Helvetica, sans-serif" font-size="32" fill="#c8d1d8">A governed runtime for persistent multi-agent AI</text>
+  <g font-family="Inter, Arial, Helvetica, sans-serif" font-size="24" font-weight="700">
+    <rect x="76" y="392" width="258" height="56" rx="28" fill="#28343c" stroke="#5b7482"/>
+    <text x="108" y="428" fill="#e8e8e8">CR - current truth</text>
+    <rect x="358" y="392" width="250" height="56" rx="28" fill="#28343c" stroke="#5b7482"/>
+    <text x="390" y="428" fill="#e8e8e8">CK - authority law</text>
+    <rect x="632" y="392" width="296" height="56" rx="28" fill="#28343c" stroke="#5b7482"/>
+    <text x="664" y="428" fill="#e8e8e8">MK - mission lifecycle</text>
+  </g>
+  <line x1="76" y1="506" x2="1204" y2="506" stroke="#3a444c" stroke-width="2"/>
+  <text x="76" y="552" font-family="Inter, Arial, Helvetica, sans-serif" font-size="25" fill="#c8d1d8">Public whitepaper + essay series</text>
+  <text x="928" y="552" font-family="Menlo, Consolas, monospace" font-size="23" fill="#9ca8b3">github.com/Chihvane</text>
+</svg>
